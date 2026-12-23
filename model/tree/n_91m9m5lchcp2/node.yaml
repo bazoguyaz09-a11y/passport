@@ -1,0 +1,7 @@
+id: n_91m9m5lchcp2
+kind: net:actor
+title: bazoguyaz09-a11y
+description: 'The passport of bazoguyaz09-a11y: their public ID and contract on the network, the one entry point for relations with them. Connectors of others attach here; private connectors inside lead to their other models.'
+attrs:
+  actorKind: individual
+  passport: true
